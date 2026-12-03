@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="Images/logo_villenoy%202.0%20600x467%20GRAND.png" alt="Logo de la Ville de Villenoy" width="180">
+
 # Ville de Villenoy
 ### Direction des Systèmes d'Information
 
